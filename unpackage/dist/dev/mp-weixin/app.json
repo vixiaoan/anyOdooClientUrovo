@@ -1,0 +1,58 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/index/index",
+    "pages/serverSetup/serverSetup",
+    "pages/tabbar/saleOrderList/saleOrderList",
+    "pages/billDetail/saleOrderDetail/saleOrderDetail",
+    "pages/tabbar/loadingList/loadingList",
+    "pages/tabbar/stockInList/stockInList",
+    "pages/tabbar/stockOutList/stockOutList",
+    "pages/tabbar/user/user",
+    "pages/tabbar/other/other",
+    "pages/billList/loadingTask"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "selectedColor": "#5e6ad2",
+    "list": [
+      {
+        "pagePath": "pages/tabbar/loadingList/loadingList",
+        "text": "铺装",
+        "iconPath": "static/icons/tabbar/loadingList.png",
+        "selectedIconPath": "static/icons/tabbar/loadingList-active.png"
+      },
+      {
+        "pagePath": "pages/tabbar/saleOrderList/saleOrderList",
+        "text": "订单",
+        "iconPath": "static/icons/tabbar/saleOrderList.png",
+        "selectedIconPath": "static/icons/tabbar/saleOrderList-active.png"
+      },
+      {
+        "pagePath": "pages/tabbar/stockInList/stockInList",
+        "text": "入库",
+        "iconPath": "static/icons/tabbar/stockInList.png",
+        "selectedIconPath": "static/icons/tabbar/stockInList-active.png"
+      },
+      {
+        "pagePath": "pages/tabbar/stockOutList/stockOutList",
+        "text": "出库",
+        "iconPath": "static/icons/tabbar/stockOutList.png",
+        "selectedIconPath": "static/icons/tabbar/stockOutList-active.png"
+      },
+      {
+        "pagePath": "pages/tabbar/other/other",
+        "text": "其他",
+        "iconPath": "static/icons/tabbar/other.png",
+        "selectedIconPath": "static/icons/tabbar/other-active.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

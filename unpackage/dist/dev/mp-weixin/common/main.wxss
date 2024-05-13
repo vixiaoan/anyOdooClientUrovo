@@ -1,0 +1,29 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*每个页面公共css */
+.container {
+	display: flex;
+	flex-direction: column;
+	align-items: left;
+	justify-content: flex-start; 
+	min-height: 50vh;
+	padding: 20px;
+	background-color: #ffffff;  /* 更改为白色背景 */
+	height: 100vh; /* 使用视口高度 */
+}
+
+

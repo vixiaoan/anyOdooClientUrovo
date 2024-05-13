@@ -1,0 +1,68 @@
+
+.top-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;  /* 增加间距 */
+}
+.business-title {
+  font-size: 24px;
+  color: #5e6ad2;
+  margin-top: 10px;
+}
+.input-container {
+  width: 100%;
+  max-width: 360px;
+}
+.input-field {
+  margin-bottom: 20px;  /* 增加间距 */
+}
+.login-btn {
+  width: 100%;
+  max-width: 360px;
+  padding: 10px;
+  margin-top: 20px;  /* 增加间距 */
+  color: white;
+  background-color: #5e6ad2;  /* 更改为鲜艳的颜色 */
+  border: none;
+  border-radius: 5px;
+}
+.login-btn:active {
+  background-color: #4f52b4;  /* 添加按下效果 */
+}
+.error-message {
+  color: red;
+  margin-top: 10px;
+}
+.links {
+  margin-top: 30px;  /* 增加间距 */
+}
+.link-text {
+  color: ##828fff;  /* 更改为鲜艳的颜色 */
+}
+.uni-list {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.uni-list-cell {
+  margin-top: 20px;  /* 增加间距 */
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.settings-icon-container {
+	position: fixed;
+	right: 20px;
+	bottom: 20px;
+}
+.settings-icon {
+	font-family: "Uniicons";
+	font-size: 24px;
+}	
+
+

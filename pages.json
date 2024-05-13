@@ -1,0 +1,133 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path" : "pages/login/login",
+			"style" : 
+			{
+				"navigationBarTitleText" : "登录",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		},		
+		{
+			"path" : "pages/serverSetup/serverSetup",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/tabbar/saleOrderList/saleOrderList",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/billDetail/saleOrderDetail/saleOrderDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/tabbar/loadingList/loadingList",
+			"style" : 
+			{
+				"navigationBarTitleText" : "铺装任务列表",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/tabbar/stockInList/stockInList",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/tabbar/stockOutList/stockOutList",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/tabbar/user/user",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/tabbar/other/other",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/billList/loadingTask",
+			"style" : 
+			{
+				"navigationBarTitleText" : "铺装任务列表"
+			}
+		}
+	],
+	
+	"tabBar": {
+		"selectedColor": "#5e6ad2",
+		"list": [
+			{
+				"pagePath": "pages/tabbar/loadingList/loadingList",
+				"text": "铺装",
+				"iconPath": "static/icons/tabbar/loadingList.png",
+				"selectedIconPath": "static/icons/tabbar/loadingList-active.png"
+			},
+			{
+				"pagePath": "pages/tabbar/saleOrderList/saleOrderList",
+				"text": "订单",
+				"iconPath": "static/icons/tabbar/saleOrderList.png",
+				"selectedIconPath": "static/icons/tabbar/saleOrderList-active.png"
+			},
+			{
+				"pagePath": "pages/tabbar/stockInList/stockInList",
+				"text": "入库",
+				"iconPath": "static/icons/tabbar/stockInList.png",
+				"selectedIconPath": "static/icons/tabbar/stockInList-active.png"
+			},
+			{
+				"pagePath": "pages/tabbar/stockOutList/stockOutList",
+				"text": "出库",
+				"iconPath": "static/icons/tabbar/stockOutList.png",
+				"selectedIconPath": "static/icons/tabbar/stockOutList-active.png"
+			},
+			{
+				"pagePath": "pages/tabbar/other/other",
+				"text": "其他",
+				"iconPath": "static/icons/tabbar/other.png",
+				"selectedIconPath": "static/icons/tabbar/other-active.png"
+			}		  
+		]
+	},	
+	
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

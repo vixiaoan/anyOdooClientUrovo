@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "铺装任务列表",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "uni-notice-bar": "/uni_modules/uni-notice-bar/components/uni-notice-bar/uni-notice-bar",
+    "uni-section": "/uni_modules/uni-section/components/uni-section/uni-section",
+    "uni-row": "/uni_modules/uni-row/components/uni-row/uni-row",
+    "uni-col": "/uni_modules/uni-row/components/uni-col/uni-col"
+  }
+}
